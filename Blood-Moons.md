@@ -16,4 +16,4 @@ So far no guaranteed means of manipulation has been found. What sparked this res
 
 ### 3. TL;DR
 
-Don't mash campfires, that only makes things slower. Just wait it out instead. After you know that the timer has passed 2520 (2 hours and 58 minutes in-game) then sit at a campfire to the next day for a Blood Moon.
+Don't mash campfires, that only makes things slower. Just wait it out instead. After you know that the timer has passed 2520 (2 hours and 48 minutes in-game) then sit at a campfire to the next day for a Blood Moon.
